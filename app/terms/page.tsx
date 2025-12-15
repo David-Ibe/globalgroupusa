@@ -45,7 +45,7 @@ export default function TermsPage() {
               </p>
               <ul className="list-disc pl-6 text-gray-700 space-y-2 mb-6">
                 <li>Infringe upon the rights of others</li>
-                <li>Restrict or inhibit anyone's use of the website</li>
+                <li>Restrict or inhibit anyone&apos;s use of the website</li>
                 <li>Violate any applicable laws or regulations</li>
                 <li>Transmit harmful or malicious code</li>
                 <li>Collect or harvest personal data without consent</li>
@@ -74,7 +74,7 @@ export default function TermsPage() {
                 6. Disclaimer of Warranties
               </h2>
               <p className="text-gray-700 leading-relaxed mb-6">
-                Our website and general information are provided "as is" without warranties of any 
+                Our website and general information are provided &quot;as is&quot; without warranties of any 
                 kind, either express or implied. We do not warrant that the website will be 
                 uninterrupted, error-free, or free of viruses or other harmful components.
               </p>

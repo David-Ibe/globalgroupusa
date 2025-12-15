@@ -35,7 +35,7 @@ export default function AboutPage() {
                 management and financial engineering consulting firm with a track record that extends 
                 across industries and regions. Our collective expertise harnesses rigorous quantitative 
                 analysis, innovative strategy, and deep sectoral knowledge to deliver actionable solutions 
-                tailored to each client's unique context.
+                tailored to each client&apos;s unique context.
               </p>
 
               <div className="grid md:grid-cols-2 gap-8 my-12">
@@ -111,8 +111,8 @@ export default function AboutPage() {
                     Our Mission
                   </h3>
                   <p className="text-lg md:text-xl leading-relaxed">
-                    "Empower organizations and communities to achieve measurable, sustainable improvement 
-                    through expert guidance, strategic execution, and innovative problem-solving."
+                    &quot;Empower organizations and communities to achieve measurable, sustainable improvement 
+                    through expert guidance, strategic execution, and innovative problem-solving.&quot;
                   </p>
                 </div>
               </div>

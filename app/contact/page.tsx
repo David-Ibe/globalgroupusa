@@ -19,7 +19,7 @@ export default function ContactPage() {
               Begin the Conversation
             </h1>
             <p className="text-lg md:text-xl text-blue-100 leading-relaxed">
-              Let's discuss how our consulting expertise aligns with your ambitions
+              Let&apos;s discuss how our consulting expertise aligns with your ambitions
             </p>
           </div>
         </div>

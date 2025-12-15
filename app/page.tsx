@@ -55,7 +55,7 @@ export default function HomePage() {
             </div>
 
             <p className="text-lg md:text-xl text-gold-accent-300 font-serif italic mb-8">
-              "Let's chart a course toward sustainable success together."
+              &quot;Let&apos;s chart a course toward sustainable success together.&quot;
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -84,7 +84,7 @@ export default function HomePage() {
             />
             <p className="text-lg text-gray-700 leading-relaxed mb-8">
               Our collective expertise harnesses rigorous quantitative analysis, innovative strategy, 
-              and deep sectoral knowledge to deliver actionable solutions tailored to each client's 
+              and deep sectoral knowledge to deliver actionable solutions tailored to each client&apos;s 
               unique context. With 30+ years at the forefront of consulting, we serve enterprises, 
               governments, and NGOs with multilingual, international teams.
             </p>
@@ -227,7 +227,7 @@ export default function HomePage() {
             Ready to Transform Your Organization?
           </h2>
           <p className="text-lg md:text-xl text-blue-100 mb-8 max-w-3xl mx-auto">
-            Let's discuss how our consulting expertise can help you achieve your strategic goals 
+            Let&apos;s discuss how our consulting expertise can help you achieve your strategic goals 
             and drive sustainable success.
           </p>
           <Link href="/contact">
