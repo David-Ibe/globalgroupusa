@@ -13,19 +13,5 @@ export default defineConfig({
   schema: {
     types: schemaTypes,
   },
-  theme: {
-    colors: {
-      default: {
-        mainNavigation: {
-          bg: '#0f172a',
-          fg: '#ffffff',
-        },
-        primary: {
-          bg: '#d97706',
-          fg: '#ffffff',
-        },
-      },
-    },
-  },
 })
 
